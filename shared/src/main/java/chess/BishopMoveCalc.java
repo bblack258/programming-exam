@@ -1,0 +1,14 @@
+package chess;
+
+import java.util.List;
+
+/**
+ * Child class to extend MoveCalc for Bishops
+ */
+
+public class BishopMoveCalc extends MoveCalc {
+
+    public BishopMoveCalc(ChessBoard board, ChessPosition startPosition, List<ChessMove> legalMoves) {
+        super(board, startPosition, legalMoves);
+    }
+}
